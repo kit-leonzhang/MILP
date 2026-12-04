@@ -1,0 +1,18 @@
+{
+  "standard": "meeting_20261105_new_load",
+  "adopted_on": "2026-11-16",
+  "meeting_date": "2026-11-05",
+  "zero_sample_spatial_policy": "uniform",
+  "zero_sample_policy_confirmed": true,
+  "zero_sample_policy_confirmed_on": "2026-11-16",
+  "rsrp_dbm": -100,
+  "coverage_fraction": 0.85,
+  "minimum_working_sources": 6,
+  "working_rrus_per_source": 1,
+  "power_prb_clip_ratio": 1,
+  "static_work_ratio": 0.25,
+  "calibration_hours": 4,
+  "external_cells": "absent",
+  "weights": "frozen_post_initial_migration",
+  "zero_online_weight": "strongest_signal_strictly_above_minus100_exact_ties_share"
+}
